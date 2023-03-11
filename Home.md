@@ -9,4 +9,7 @@ WeirdStorage(ウィアドストレージ)という名前は、名前を訳すと
 * JavaScript
 * Bootstrap5
 
+## 今後の展望
+JavaとSpringを学習中なので、ポートフォリオサイトにJavaで作成したWebアプリケーションを組み込みたい
+
 
