@@ -1,4 +1,4 @@
-#ポートフォリオサイト　WeirdStorageへようこそ
+# ポートフォリオサイト　WeirdStorageへようこそ
 
 ## WeirdStorageとは？
 WeirdStorageは、制作したアプリケーション等の作品置き場兼自己紹介の掲示を行っているポートフォリオサイトです。
